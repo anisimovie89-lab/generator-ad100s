@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#06080A"/>
+  <g font-family="sans-serif">
+    <text x="80" y="290" font-size="110" font-weight="bold" fill="#EDEAE0">АД-100С</text>
+    <text x="80" y="370" font-size="44" fill="#FFB300">Дизельный генератор 100 кВА - запуск за 8 секунд</text>
+  </g>
+  <path d="M700 120 L560 300 h70 l-40 210 140 -180 h-70 z" fill="#FFB300" opacity=".9"/>
+</svg>
